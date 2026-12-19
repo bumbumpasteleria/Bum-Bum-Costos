@@ -86,6 +86,9 @@ const MODULE_GUIDES = {
   "Cotizador": {
     "title": "Calcula un encargo",
     "steps": [
+      "En Rellenos adicionales pulsa + Añadir relleno, elige una receta de Encargos y su cantidad para todo el pedido: 0.5 es media receta. Su costo se suma automáticamente. No repitas un relleno ya incluido en la receta principal. Los importes manuales de rellenos son costos extra distintos.",
+      "Selecciona una foto de referencia del pastel. Aparece en el PDF para cliente y en la cotización guardada. Al pasar la cotización a un pedido se conservan la foto y las recetas de relleno.",
+      "Descargar el PDF limpia el formulario para una nueva cotización. Guarda primero si quieres conservarla en Cotizaciones guardadas. Si la exportación falla, se conserva el formulario. Los PDF de cotizaciones ya guardadas no borran un formulario nuevo.",
       "Elige un recetario de Encargos y luego una receta.",
       "Indica cuántos rendimientos completos de esa receta necesitas.",
       "Revisa los ingredientes y materiales incluidos en la receta. Añade solo los materiales adicionales del encargo, decoraciones, mano de obra fija o por horas, rellenos adicionales, entrega y otros gastos.",
