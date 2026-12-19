@@ -100,14 +100,17 @@ Prepara tu catálogo de decoraciones
 
 Calcula un encargo
 
-1. Elige un recetario de Encargos y luego una receta.
-2. Indica cuántos rendimientos completos de esa receta necesitas.
-3. Revisa los ingredientes y materiales incluidos en la receta. Añade solo los materiales adicionales del encargo, decoraciones, mano de obra fija o por horas, rellenos adicionales, entrega y otros gastos.
-4. Elige Margen sobre venta o Recargo sobre costo y su porcentaje.
-5. Abre Logo y presentación de mi negocio, sube tu logo, elige el color y guarda nombre y contacto. Un PNG con transparencia conserva el fondo transparente para integrarlo en la cotización. La cuenta de Bum Bum ya tiene precargados su logo original y la paleta crema, vino y rosa; las demás cuentas conservan su propia identidad. Se conserva en tu cuenta y se aplica a los PDF que generes. Completa cliente, contacto, entrega, validez y notas si los necesitas. Revisa el desglose de artículos y costos y pulsa Guardar cotización. En cotizaciones guardadas, abre Ver cotización completa. PDF para cliente muestra el producto y precio final; PDF interno con costos incluye desglose y ganancia.
-6. El borrador de trabajo se conserva al cambiar de módulo o recargar, en este dispositivo y para esta cuenta. Guardar confirma el registro en la nube; cancelar o limpiar descarta el formulario correspondiente.
-7. En Android, al exportar un documento se abre el selector del teléfono para guardarlo o compartirlo. Elige un destino privado para los archivos con información de tu negocio.
-8. Las actualizaciones de Android requieren descargar e instalar una versión nueva. Guarda tus borradores en la nube antes de reemplazar una instalación de prueba; no desinstales hasta tener el nuevo instalador y comprobar tus datos.
+1. En Rellenos adicionales pulsa + Añadir relleno, elige una receta de Encargos y su cantidad para todo el pedido: 0.5 es media receta. Su costo se suma automáticamente. No repitas un relleno ya incluido en la receta principal. Los importes manuales de rellenos son costos extra distintos.
+2. Selecciona una foto de referencia del pastel. Aparece en el PDF para cliente y en la cotización guardada. Al pasar la cotización a un pedido se conservan la foto y las recetas de relleno.
+3. Descargar el PDF limpia el formulario para una nueva cotización. Guarda primero si quieres conservarla en Cotizaciones guardadas. Si la exportación falla, se conserva el formulario. Los PDF de cotizaciones ya guardadas no borran un formulario nuevo.
+4. Elige un recetario de Encargos y luego una receta.
+5. Indica cuántos rendimientos completos de esa receta necesitas.
+6. Revisa los ingredientes y materiales incluidos en la receta. Añade solo los materiales adicionales del encargo, decoraciones, mano de obra fija o por horas, rellenos adicionales, entrega y otros gastos.
+7. Elige Margen sobre venta o Recargo sobre costo y su porcentaje.
+8. Abre Logo y presentación de mi negocio, sube tu logo, elige el color y guarda nombre y contacto. Un PNG con transparencia conserva el fondo transparente para integrarlo en la cotización. La cuenta de Bum Bum ya tiene precargados su logo original y la paleta crema, vino y rosa; las demás cuentas conservan su propia identidad. Se conserva en tu cuenta y se aplica a los PDF que generes. Completa cliente, contacto, entrega, validez y notas si los necesitas. Revisa el desglose de artículos y costos y pulsa Guardar cotización. En cotizaciones guardadas, abre Ver cotización completa. PDF para cliente muestra el producto y precio final; PDF interno con costos incluye desglose y ganancia.
+9. El borrador de trabajo se conserva al cambiar de módulo o recargar, en este dispositivo y para esta cuenta. Guardar confirma el registro en la nube; cancelar o limpiar descarta el formulario correspondiente.
+10. En Android, al exportar un documento se abre el selector del teléfono para guardarlo o compartirlo. Elige un destino privado para los archivos con información de tu negocio.
+11. Las actualizaciones de Android requieren descargar e instalar una versión nueva. Guarda tus borradores en la nube antes de reemplazar una instalación de prueba; no desinstales hasta tener el nuevo instalador y comprobar tus datos.
 
 **Ejemplo:** Si tu receta rinde 12 galletas y necesitas 24, coloca 2 en Cantidad de rendimientos.
 
